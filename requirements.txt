@@ -1,0 +1,5 @@
+flet>=0.25.0
+chardet>=5.2.0
+ebooklib>=0.18
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
